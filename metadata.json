@@ -1,0 +1,6 @@
+{
+  "name": "My Automatic Story AI",
+  "description": "Create original Hindi stories with 5 AI scenes, Hindi voice narration, private AI gallery, and vertical 9:16 YouTube Shorts video creation with daily 6:00 PM scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

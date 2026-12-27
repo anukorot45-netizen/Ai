@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Automatic Story AI</string>
+    <string name="tagline">Create • Generate • Watch</string>
+    <string name="subtitle_home">Your Personal AI Story Creator</string>
+    <string name="upload_approval_question">क्या अब Video Upload कर दूँ?</string>
+    <string name="firebase_required_notice">Preview Mode: Live Gemini AI story &amp; image generation requires Firebase AI Logic. Enable Firebase to replace labeled sample stories and scene previews with live AI output.</string>
+    <string name="notification_channel_id">daily_story_channel</string>
+    <string name="notification_channel_name">Daily Story Reminders</string>
+    <string name="notification_channel_desc">Daily 6:00 PM reminder to generate Hindi stories and YouTube Shorts.</string>
+</resources>
